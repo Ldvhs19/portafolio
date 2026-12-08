@@ -4,178 +4,224 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Luisana Hernández</title>
-<meta name="description" content="Luisana Hernández, desarrolladora full-stack y QA en Grupo BT Travel. Pagos con Banco Mercantil, analítica comercial con IA, verificación de pagos y apps Flutter.">
+<meta name="description" content="Luisana Hernández, desarrolladora Full-Stack y QA en Grupo BT Travel. Sistemas de pagos, analítica comercial con IA y aplicaciones móviles en producción.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --paper:#fcfcfb; --ink:#1c1f24; --soft:#575e68; --rule:#dfe2e6;
-  --blue:#2446a6; --mark:#fff1b8;
+  --bg:#ffffff; --ink:#18202b; --text:#47515e; --soft:#6b7582; --rule:#e4e7eb;
+  --accent:#1f5fbf; --tag-bg:#eaf1fb; --tag-ink:#1c4f9c; --hover:#f5f7fa;
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
-    --paper:#17191d; --ink:#e9eaec; --soft:#a3a9b2; --rule:#30343a;
-    --blue:#8fa9f5; --mark:#4a4220;
+    --bg:#121821; --ink:#e7ebf0; --text:#aab3bf; --soft:#828c99; --rule:#252e3a;
+    --accent:#7aa7f0; --tag-bg:#1b2a40; --tag-ink:#9cbdf3; --hover:#18202b;
   }
 }
 :root[data-theme="dark"]{
-  --paper:#17191d; --ink:#e9eaec; --soft:#a3a9b2; --rule:#30343a;
-  --blue:#8fa9f5; --mark:#4a4220;
+  --bg:#121821; --ink:#e7ebf0; --text:#aab3bf; --soft:#828c99; --rule:#252e3a;
+  --accent:#7aa7f0; --tag-bg:#1b2a40; --tag-ink:#9cbdf3; --hover:#18202b;
 }
 *{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.65 "Source Serif 4",Georgia,serif;-webkit-font-smoothing:antialiased}
-@media (max-width:560px){body{font-size:17px}.intro{padding:64px 0 56px}}
-a{color:var(--blue);text-underline-offset:3px;text-decoration-thickness:1px}
-a:hover{text-decoration-thickness:2px}
-:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:2px}
-.sans{font-family:"Schibsted Grotesk",system-ui,sans-serif}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 "IBM Plex Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--ink)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:3px}
 
-.page{max-width:720px;margin:0 auto;padding:0 20px}
-.top{display:flex;justify-content:space-between;align-items:center;padding:28px 0 0;font:500 15px/1 "Schibsted Grotesk",system-ui,sans-serif}
-.top nav{display:flex;gap:22px}
-.top nav a{color:var(--soft);text-decoration:none}
-.top nav a:hover{color:var(--ink)}
-.theme{background:none;border:0;padding:0;color:var(--soft);font:inherit;cursor:pointer}
+.layout{max-width:1160px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:5fr 7fr;gap:64px}
+.side{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;justify-content:space-between;padding:88px 0 56px}
+.side h1{color:var(--ink);font-size:44px;line-height:1.1;font-weight:700;letter-spacing:-.02em;margin:0}
+.role{color:var(--ink);font-size:19px;font-weight:500;margin:12px 0 0}
+.pitch{max-width:34ch;margin:16px 0 0}
+.toc{list-style:none;padding:0;margin:56px 0 0}
+.toc a{display:inline-flex;align-items:center;gap:14px;padding:7px 0;color:var(--soft);text-decoration:none;font-size:14px;font-weight:600}
+.toc a::before{content:"";width:28px;height:1px;background:currentColor;transition:width .2s}
+.toc a:hover,.toc a.on{color:var(--ink)}
+.toc a:hover::before,.toc a.on::before{width:56px}
+.contact-links{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:14px;font-weight:500}
+.contact-links a{color:var(--soft);text-decoration:none}
+.contact-links a:hover{color:var(--ink)}
+.theme{margin-top:18px;background:none;border:1px solid var(--rule);color:var(--soft);font:inherit;font-size:13px;padding:5px 12px;border-radius:6px;cursor:pointer}
 .theme:hover{color:var(--ink)}
-@media (max-width:560px){.top nav a:not(:last-child){display:none}}
 
-.intro{padding:96px 0 72px}
-.intro h1{font:700 clamp(40px,8vw,64px)/1.02 "Schibsted Grotesk",system-ui,sans-serif;letter-spacing:-0.035em;margin:0 0 32px}
-.intro .hello{font-size:clamp(22px,3.4vw,27px);line-height:1.4;margin:0 0 22px}
-.intro p{margin:0 0 18px;color:var(--soft)}
-.intro p strong{color:var(--ink);font-weight:600}
-.links{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:30px;font:600 16px/1.3 "Schibsted Grotesk",system-ui,sans-serif}
+.content{padding:88px 0 64px}
+section{margin-bottom:104px;scroll-margin-top:32px}
+h2{color:var(--ink);font-size:14px;font-weight:700;margin:0 0 24px}
+.about p{margin:0 0 16px}
+.about strong{color:var(--ink);font-weight:600}
 
-h2{font:700 15px/1.3 "Schibsted Grotesk",system-ui,sans-serif;color:var(--soft);margin:0 0 28px;padding-top:20px;border-top:1px solid var(--rule)}
-section{margin-bottom:80px}
+.entry{display:grid;grid-template-columns:140px 1fr;gap:20px;padding:20px;margin:0 -20px 12px;border-radius:8px;transition:background .15s}
+.entry:hover{background:var(--hover)}
+.entry .when{font-size:13px;font-weight:500;color:var(--soft);padding-top:3px}
+.entry h3{color:var(--ink);font-size:16.5px;font-weight:600;line-height:1.4;margin:0}
+.entry .org{color:var(--soft);font-weight:500;font-size:15px}
+.entry p{margin:8px 0 0;font-size:15px}
+.entry ul{margin:10px 0 0;padding-left:18px;font-size:15px}
+.entry li{margin-bottom:4px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:14px 0 0}
+.tags li{font-size:12.5px;font-weight:500;background:var(--tag-bg);color:var(--tag-ink);padding:3px 10px;border-radius:999px;margin:0}
+.entry .link{display:inline-block;margin-top:12px;font-size:14px;font-weight:600;color:var(--accent);text-decoration:none}
+.entry .link:hover{text-decoration:underline}
+.result{color:var(--ink);font-weight:500}
+.cv-link{display:inline-block;margin-top:8px;font-weight:600;color:var(--accent);text-decoration:none}
+.cv-link:hover{text-decoration:underline}
 
-.work{margin-bottom:52px}
-.work h3{font:700 25px/1.2 "Schibsted Grotesk",system-ui,sans-serif;letter-spacing:-0.015em;margin:0 0 6px}
-.work .what{font-style:italic;color:var(--soft);margin:0 0 14px}
-.work p{margin:0 0 14px}
-.work mark{background:var(--mark);color:inherit;padding:0 2px}
-.work .stack{font:500 14.5px/1.5 "Schibsted Grotesk",system-ui,sans-serif;color:var(--soft);margin:0 0 8px}
-.work .more{font:600 15px/1.4 "Schibsted Grotesk",system-ui,sans-serif}
+footer{font-size:13.5px;color:var(--soft);max-width:52ch}
 
-.tools{margin:0}
-.tools div{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:10px 0;border-bottom:1px solid var(--rule)}
-.tools dt{font:600 15.5px/1.6 "Schibsted Grotesk",system-ui,sans-serif}
-.tools dd{margin:0}
-@media (max-width:560px){.tools div{grid-template-columns:1fr;gap:2px}}
-
-.jobs{list-style:none;margin:0;padding:0}
-.jobs li{display:grid;grid-template-columns:150px 1fr;gap:16px;margin-bottom:26px}
-.jobs .when{font:500 14.5px/1.75 "Schibsted Grotesk",system-ui,sans-serif;color:var(--soft)}
-.jobs b{display:block;font:600 18px/1.4 "Schibsted Grotesk",system-ui,sans-serif}
-.jobs p{margin:4px 0 0;color:var(--soft)}
-@media (max-width:560px){.jobs li{grid-template-columns:1fr;gap:0}}
-
-.contact p{margin:0 0 12px}
-.contact .mail{font:700 clamp(22px,5vw,30px)/1.3 "Schibsted Grotesk",system-ui,sans-serif;letter-spacing:-0.01em;word-break:break-word}
-footer{color:var(--soft);font-size:15px;padding:32px 0 56px;border-top:1px solid var(--rule)}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr;gap:0}
+  .side{position:static;height:auto;padding:64px 0 32px}
+  .toc{display:none}
+  .contact-links{margin-top:24px}
+  .content{padding-top:24px}
+  section{margin-bottom:72px}
+}
+@media (max-width:560px){
+  .side h1{font-size:36px}
+  .entry{grid-template-columns:1fr;gap:4px;padding:16px 0;margin:0 0 8px}
+  .entry:hover{background:none}
+}
 </style>
 </head>
 <body>
-<div class="page">
-  <header class="top">
-    <nav aria-label="Secciones">
-      <a href="#trabajo">Trabajo</a>
-      <a href="#experiencia">Experiencia</a>
-      <a href="#contacto">Contacto</a>
-    </nav>
-    <button class="theme" id="theme" type="button">Modo oscuro</button>
+<div class="layout">
+  <header class="side">
+    <div>
+      <h1>Luisana Hernández</h1>
+      <p class="role">Desarrolladora Full-Stack &amp; QA</p>
+      <p class="pitch">Desarrollo sistemas de pagos, analítica comercial y aplicaciones móviles que operan en producción.</p>
+      <nav aria-label="Secciones">
+        <ul class="toc">
+          <li><a href="#sobre-mi">Sobre mí</a></li>
+          <li><a href="#experiencia">Experiencia</a></li>
+          <li><a href="#proyectos">Proyectos</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div>
+      <div class="contact-links">
+        <a href="https://github.com/ldvhs19">GitHub</a>
+        <a href="mailto:luisanaudone@gmail.com">luisanaudone@gmail.com</a>
+        <a href="cv/CV_Luisana_Hernandez_ES.pdf">CV</a>
+        <a href="cv/CV_Luisana_Hernandez_EN.pdf">Resume (EN)</a>
+      </div>
+      <button class="theme" id="theme" type="button">Modo oscuro</button>
+    </div>
   </header>
 
-  <main>
-    <section class="intro">
-      <h1>Luisana Hernández</h1>
-      <p class="hello">Hola, soy Luisana. Programo los sistemas con los que Grupo BT&nbsp;Travel cobra, vende y atiende a sus clientes.</p>
-      <p>Entré a la empresa como pasante en febrero de 2026 y me quedé como desarrolladora. Desde entonces he llevado a producción <strong>cinco sistemas</strong>, casi todos de punta a punta: base de datos, API, interfaz y despliegue.</p>
-      <p>Empecé en QA, y se nota: antes de que alguien use lo que hago, ya lo rompí yo varias veces a propósito. Estudio Informática en la Universidad de Oriente.</p>
-      <div class="links">
-        <a href="cv/CV_Luisana_Hernandez_ES.pdf">Descargar CV</a>
-        <a href="cv/CV_Luisana_Hernandez_EN.pdf">Resume in English</a>
-        <a href="https://github.com/ldvhs19">GitHub</a>
-      </div>
-    </section>
-
-    <section id="trabajo">
-      <h2>Lo que he construido</h2>
-
-      <article class="work">
-        <h3>Pasarela de pagos con Banco Mercantil</h3>
-        <p class="what">Cobros en línea con Botón de Pagos Web y Pago Móvil, para varios comercios.</p>
-        <p>Lo más importante aquí era que nadie pagara dos veces. Cada cobro lleva una llave de idempotencia, las notificaciones del banco se confirman al instante y se deduplican, y a los comercios les avisamos con webhooks firmados que se reintentan si fallan. El cifrado sigue la especificación del banco, con claves separadas por comercio.</p>
-        <p>Tiene <mark>unas 150 pruebas automatizadas</mark> entre Vitest y Playwright, y el pipeline revisa que no se cuele ningún secreto antes de desplegar.</p>
-        <p class="stack">TypeScript, Express, Prisma, Next.js 15, MySQL</p>
-        <a class="more" href="https://github.com/ldvhs19/portafolio/blob/main/proyectos/01-pasarela-pagos-mercantil.md">Leer el caso de estudio</a>
-      </article>
-
-      <article class="work">
-        <h3>Inteligencia comercial con asistente de IA</h3>
-        <p class="what">CRM y analítica de ventas para el área comercial.</p>
-        <p>Antes los reportes se armaban a mano con exportaciones del ERP. Ahora el equipo ve ventas, cartera y alertas de cada agencia en una sola pantalla, y puede preguntarle a un asistente cosas como «¿qué agencias dejaron de comprar este mes?».</p>
-        <p>El asistente usa 22 herramientas sobre una API de solo lectura y ve únicamente lo que el usuario tiene permiso de ver. Armé un set de preguntas con respuestas verificadas en SQL para evaluarlo: acertó <mark>13 de 13</mark>. Y la consulta más lenta del sistema pasó de <mark>41 segundos a menos de 300 ms</mark>.</p>
-        <p class="stack">React 19, Express, Prisma, MySQL, n8n, OpenAI</p>
-        <a class="more" href="https://github.com/ldvhs19/portafolio/blob/main/proyectos/02-inteligencia-comercial-ia.md">Leer el caso de estudio</a>
-      </article>
-
-      <article class="work">
-        <h3>Verificador de pagos multi-agencia</h3>
-        <p class="what">Comprueba contra el banco los pagos que reportan los clientes.</p>
-        <p>Verifica Pago Móvil y transferencias en tiempo real, y si alguien intenta usar el mismo comprobante dos veces, avisa quién lo verificó primero y en qué agencia. Los clientes también pueden mandar el comprobante por WhatsApp: la IA lo lee y el sistema lo valida. Los pagos por Zelle y Binance se extraen de los correos con n8n.</p>
-        <p class="stack">Express, MySQL, React 19, n8n, OpenAI</p>
-        <a class="more" href="https://github.com/ldvhs19/portafolio/blob/main/proyectos/03-verificador-pagos.md">Leer el caso de estudio</a>
-      </article>
-
-      <article class="work">
-        <h3>Encuestas de satisfacción</h3>
-        <p class="what">Encuestas para hoteles y excursiones, con su propio dashboard.</p>
-        <p>Las preguntas viven en plantillas, así que cambiar una encuesta no obliga a publicar otra versión de la app. Hay preguntas que aparecen según lo que se respondió antes, y el dashboard tiene gráficos, filtros y exportación a CSV.</p>
-        <p class="stack">Flutter, Riverpod, Firestore</p>
-        <a class="more" href="https://github.com/ldvhs19/portafolio/blob/main/proyectos/04-encuestas-satisfaccion.md">Leer el caso de estudio</a>
-      </article>
-
-      <article class="work">
-        <h3>Órbita Mobile</h3>
-        <p class="what">La bandeja de WhatsApp e Instagram de los agentes, en el teléfono.</p>
-        <p>Hice la app para que los agentes atiendan desde el móvil sin perder mensajes: notificaciones agrupadas por conversación que abren el chat al tocarlas, filtros por unidad de negocio y envío de archivos. La plataforma web de Órbita la desarrolló otro equipo; ahí mi parte fue auditarla (funcionalidad y UX) e integrar sus tenants con el CRM comercial.</p>
-        <p class="stack">Flutter, Firebase Cloud Messaging, REST</p>
-        <a class="more" href="https://github.com/ldvhs19/portafolio/blob/main/proyectos/05-orbita-mobile.md">Leer el caso de estudio</a>
-      </article>
-    </section>
-
-    <section id="herramientas">
-      <h2>Con qué trabajo</h2>
-      <dl class="tools">
-        <div><dt>Backend</dt><dd>Node.js, Express, TypeScript, Prisma, Python y Django</dd></div>
-        <div><dt>Frontend</dt><dd>React 19, Next.js 15, Vite, Tailwind CSS</dd></div>
-        <div><dt>Móvil</dt><dd>Flutter, Riverpod, Firestore, Cloud Messaging</dd></div>
-        <div><dt>Pruebas</dt><dd>Vitest, Playwright, Selenium WebDriver, Postman</dd></div>
-        <div><dt>Datos y servidores</dt><dd>MySQL, PostgreSQL, Docker, Nginx, PM2, GitHub Actions</dd></div>
-        <div><dt>IA y diseño</dt><dd>n8n, agentes con OpenAI, Figma</dd></div>
-      </dl>
+  <main class="content">
+    <section id="sobre-mi" class="about">
+      <h2>Sobre mí</h2>
+      <p>Soy desarrolladora full-stack en <strong>Grupo BT Travel</strong>. Diseño, construyo y mantengo los sistemas con los que la empresa procesa pagos, analiza sus ventas y atiende a sus clientes, desde el modelo de datos y la API hasta la interfaz, las pruebas y el despliegue.</p>
+      <p>Comencé mi carrera en aseguramiento de calidad, y esa base define cómo trabajo: incorporo pruebas automatizadas, integración continua y despliegues con rollback como parte del desarrollo, no como un paso posterior.</p>
+      <p>Curso el décimo semestre de Licenciatura en Informática en la Universidad de Oriente.</p>
     </section>
 
     <section id="experiencia">
       <h2>Experiencia</h2>
-      <ol class="jobs" reversed>
-        <li><span class="when">Feb 2026 – hoy</span><div><b>Desarrolladora full-stack y automatización, Grupo BT Travel</b><p>Entré como pasante y seguí en el equipo. Pagos, analítica comercial, verificación de pagos y apps móviles.</p></div></li>
-        <li><span class="when">Ene 2025 – hoy</span><div><b>Diseñadora UX/UI, Norkut</b><p>Trabajo de grado: bibliotecas de componentes en Figma, wireframes y prototipos.</p></div></li>
-        <li><span class="when">Ene – Dic 2023</span><div><b>Pasante de QA, Norkut</b><p>Pruebas automatizadas con Selenium y reporte de defectos.</p></div></li>
-        <li><span class="when">2018 – hoy</span><div><b>Licenciatura en Informática, Universidad de Oriente</b><p>Décimo semestre. Presento las pasantías en enero de 2027.</p></div></li>
-      </ol>
+
+      <article class="entry">
+        <div class="when">Feb 2026 – presente</div>
+        <div>
+          <h3>Desarrolladora Full-Stack y Automatización <span class="org">· Grupo BT Travel</span></h3>
+          <p>Desarrollo individual de cinco sistemas que hoy están en producción: una pasarela de pagos integrada con Banco Mercantil, una plataforma de inteligencia comercial con asistente de IA, un verificador de pagos multi-agencia y dos aplicaciones Flutter. Auditoría funcional y de UX de la plataforma web Órbita e integración de sus tenants con el CRM.</p>
+          <ul class="tags"><li>TypeScript</li><li>Node.js</li><li>React</li><li>Next.js</li><li>Flutter</li><li>MySQL</li><li>n8n</li><li>Docker</li></ul>
+        </div>
+      </article>
+
+      <article class="entry">
+        <div class="when">Ene 2025 – presente</div>
+        <div>
+          <h3>Diseñadora UX/UI <span class="org">· Norkut, C.A.</span></h3>
+          <p>Trabajo de grado. Bibliotecas de componentes en Figma con Atomic Design, wireframes y prototipos de alta fidelidad.</p>
+          <ul class="tags"><li>Figma</li><li>Atomic Design</li><li>Prototipado</li></ul>
+        </div>
+      </article>
+
+      <article class="entry">
+        <div class="when">Ene – Dic 2023</div>
+        <div>
+          <h3>Pasante de Aseguramiento de Calidad <span class="org">· Norkut, C.A.</span></h3>
+          <p>Automatización de pruebas con Selenium WebDriver, ejecución de ciclos de prueba y documentación de defectos.</p>
+          <ul class="tags"><li>Selenium</li><li>Pruebas funcionales</li><li>Postman</li></ul>
+        </div>
+      </article>
+
+      <a class="cv-link" href="cv/CV_Luisana_Hernandez_ES.pdf">Ver CV completo</a>
     </section>
 
-    <section id="contacto" class="contact">
-      <h2>Contacto</h2>
-      <p>Si tienes un proyecto o una oportunidad en mente, escríbeme:</p>
-      <p><a class="mail" href="mailto:luisanaudone@gmail.com">luisanaudone@gmail.com</a></p>
+    <section id="proyectos">
+      <h2>Proyectos</h2>
+
+      <article class="entry">
+        <div class="when">Pagos</div>
+        <div>
+          <h3>Pasarela de pagos con Banco Mercantil</h3>
+          <p>Cobros en línea con Botón de Pagos Web y Pago Móvil (C2P) para varios comercios, diseñada para que un reintento nunca genere un cobro doble.</p>
+          <ul>
+            <li>Idempotencia, webhooks deduplicados y notificaciones firmadas con HMAC hacia los comercios.</li>
+            <li>Cifrado según la especificación del banco, con claves separadas por comercio.</li>
+            <li><span class="result">~150 pruebas automatizadas</span> (Vitest y Playwright) y CI con escaneo de secretos.</li>
+          </ul>
+          <ul class="tags"><li>TypeScript</li><li>Express</li><li>Prisma</li><li>Next.js 15</li><li>MySQL</li></ul>
+          <a class="link" href="https://github.com/ldvhs19/portafolio/blob/main/proyectos/01-pasarela-pagos-mercantil.md">Ver caso de estudio</a>
+        </div>
+      </article>
+
+      <article class="entry">
+        <div class="when">Datos e IA</div>
+        <div>
+          <h3>Inteligencia comercial con asistente de IA</h3>
+          <p>CRM y analítica de ventas que reemplazó los reportes manuales del área comercial, con un asistente que responde preguntas sobre los datos de la empresa.</p>
+          <ul>
+            <li>Agente con 22 herramientas sobre una API de solo lectura que respeta los permisos de cada usuario.</li>
+            <li>Evaluación con respuestas verificadas en SQL: <span class="result">13 de 13 aciertos</span>.</li>
+            <li>Consulta más pesada optimizada de <span class="result">41 s a menos de 300 ms</span>.</li>
+          </ul>
+          <ul class="tags"><li>React 19</li><li>Express</li><li>Prisma</li><li>MySQL</li><li>n8n</li><li>OpenAI</li></ul>
+          <a class="link" href="https://github.com/ldvhs19/portafolio/blob/main/proyectos/02-inteligencia-comercial-ia.md">Ver caso de estudio</a>
+        </div>
+      </article>
+
+      <article class="entry">
+        <div class="when">Automatización</div>
+        <div>
+          <h3>Verificador de pagos multi-agencia</h3>
+          <p>Valida contra el banco los pagos reportados por los clientes y bloquea comprobantes reutilizados entre agencias.</p>
+          <ul>
+            <li>Verificación en tiempo real de Pago Móvil y transferencias.</li>
+            <li>Bot de WhatsApp que lee el comprobante con IA y lo valida automáticamente.</li>
+          </ul>
+          <ul class="tags"><li>Express</li><li>MySQL</li><li>React</li><li>n8n</li></ul>
+          <a class="link" href="https://github.com/ldvhs19/portafolio/blob/main/proyectos/03-verificador-pagos.md">Ver caso de estudio</a>
+        </div>
+      </article>
+
+      <article class="entry">
+        <div class="when">Móvil</div>
+        <div>
+          <h3>Encuestas de satisfacción</h3>
+          <p>App de encuestas para hoteles y excursiones con formularios dinámicos y preguntas condicionales, que se actualizan sin publicar una nueva versión. Incluye dashboard con gráficos y exportación CSV.</p>
+          <ul class="tags"><li>Flutter</li><li>Riverpod</li><li>Firestore</li></ul>
+          <a class="link" href="https://github.com/ldvhs19/portafolio/blob/main/proyectos/04-encuestas-satisfaccion.md">Ver caso de estudio</a>
+        </div>
+      </article>
+
+      <article class="entry">
+        <div class="when">Móvil</div>
+        <div>
+          <h3>Órbita Mobile</h3>
+          <p>Bandeja de WhatsApp e Instagram para que los agentes atiendan clientes desde el teléfono, con notificaciones push agrupadas por conversación y filtros por unidad de negocio.</p>
+          <ul class="tags"><li>Flutter</li><li>Firebase Cloud Messaging</li><li>REST</li></ul>
+          <a class="link" href="https://github.com/ldvhs19/portafolio/blob/main/proyectos/05-orbita-mobile.md">Ver caso de estudio</a>
+        </div>
+      </article>
     </section>
+
+    <footer>El código fuente de estos sistemas se mantiene en repositorios privados. Los casos de estudio describen su arquitectura, decisiones técnicas y resultados.</footer>
   </main>
-
-  <footer>El código de estos sistemas está en repositorios privados. Aquí cuento cómo están hechos y qué resultados dieron.</footer>
 </div>
 <script>
 (function(){
@@ -189,6 +235,15 @@ footer{color:var(--soft);font-size:15px;padding:32px 0 56px;border-top:1px solid
     try{localStorage.setItem(key,next);}catch(e){}
     label();
   });
+  var links=[].slice.call(document.querySelectorAll(".toc a"));
+  if("IntersectionObserver" in window){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){
+        links.forEach(function(a){a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id);});
+      }});
+    },{rootMargin:"-40% 0px -55% 0px"});
+    links.forEach(function(a){var s=document.querySelector(a.getAttribute("href")); if(s) io.observe(s);});
+  }
 })();
 </script>
 </body>

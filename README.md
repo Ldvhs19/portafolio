@@ -1,6 +1,6 @@
 ﻿# Luisana Hernández · Desarrolladora Full-Stack & QA
 
-Portafolio de los sistemas que diseñé, construí y llevé a producción en **Grupo BT Travel**, donde ingresé como pasante en febrero de 2026 y hoy trabajo como desarrolladora. Soy estudiante de Licenciatura en Informática en la Universidad de Oriente (UDO).
+Portafolio de los sistemas que he diseñado, construido y llevado a producción como desarrolladora en **Grupo BT Travel**. Soy estudiante de Licenciatura en Informática en la Universidad de Oriente (UDO).
 
 🌐 **Portafolio web:** https://ldvhs19.github.io/portafolio
 📄 **CV:** [Español (PDF)](cv/CV_Luisana_Hernandez_ES.pdf) · [English (PDF)](cv/CV_Luisana_Hernandez_EN.pdf)
