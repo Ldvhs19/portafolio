@@ -1,6 +1,6 @@
-# Plataforma de Inteligencia Comercial con asistente de IA (Commercial AI)
+﻿# Plataforma de Inteligencia Comercial con asistente de IA (Commercial AI)
 
-> Sistema en producción · Grupo BT Travel · Sep – Dic 2026 · 296 commits · desarrollo individual
+> Sistema en producción · Grupo BT Travel · Sep 2026 – presente · 296 commits · desarrollo individual
 
 ## El problema
 El área comercial armaba a mano los reportes de ventas a partir de exportaciones del ERP. No tenía una vista única de cada agencia cliente ni alertas cuando una agencia dejaba de comprar.
