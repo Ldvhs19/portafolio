@@ -1,0 +1,86 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luisana Hernández Resume</title>
+<link rel="stylesheet" href="cv.css">
+</head>
+<body>
+<header>
+  <h1>Luisana Hernández Salazar</h1>
+  <div class="role">Full-Stack Developer &amp; QA</div>
+  <div class="contact">
+    <span>Nueva Esparta, Venezuela · Open to remote</span>
+    <span>+58 412-389-7166</span>
+    <a href="mailto:luisanaudone@gmail.com">luisanaudone@gmail.com</a>
+    <a href="https://github.com/TU-USUARIO">github.com/TU-USUARIO</a>
+    <a href="https://TU-USUARIO.github.io/portafolio">Portfolio: TU-USUARIO.github.io/portafolio</a>
+  </div>
+</header>
+
+<h2>Summary</h2>
+<p>Final-year Computer Science student (Universidad de Oriente) who completed a 2026 internship at Grupo BT Travel designing, building and shipping five production systems: a payment gateway integrated with Banco Mercantil, a commercial-intelligence platform with an AI assistant, a multi-branch payment verifier and two Flutter apps. I combine full-stack development (Node.js/TypeScript, React/Next.js, Flutter, MySQL) with QA practice: automated testing, CI/CD, and API and webhook validation.</p>
+
+<h2>Experience</h2>
+<div class="job">
+  <div class="job-head">
+    <div><span class="job-title">Full-Stack Developer &amp; Automation Intern</span> · <span class="job-org">Grupo BT Travel</span></div>
+    <div class="dates">Feb 2026 – Dec 2026</div>
+  </div>
+  <ul>
+    <li><b>Production payment gateway</b> for Banco Mercantil's Web Payment Button and C2P mobile payments (Node.js/TypeScript, Express, Prisma, MySQL, Next.js 15): multi-merchant, AES-128 encryption per the bank's spec, acknowledged webhooks, deduplication and idempotency keys to prevent double charges.</li>
+    <li><b>Commercial-intelligence platform and CRM</b> built in ~3 months (296 commits): React 19 + Express/Prisma, 47 data models, ~180 REST endpoints, and 5-role access control with financial-privacy rules.</li>
+    <li><b>AI assistant</b> using n8n + OpenAI with 22 tools over a read-only API that inherits the user's permissions; built an SQL-verified evaluation set and compared models (13/13 correct, ~6 s median).</li>
+    <li><b>Performance work:</b> covering indexes, single-pass SQL and scoped caching (one query went from 41 s to under 300 ms); batched bulk ERP imports with real-time progress.</li>
+    <li><b>Multi-branch payment verifier</b> (Express, MySQL, React): real-time checks against Mercantil's API, duplicate-receipt detection, and a WhatsApp bot built with n8n + AI that validates payment receipts.</li>
+    <li><b>Flutter apps:</b> a multi-company satisfaction-survey app with dynamic forms and analytics (Riverpod, Firestore), and an omnichannel WhatsApp/Instagram inbox for agents with push notifications (FCM).</li>
+    <li><b>Quality and DevOps:</b> ~150 test cases (Vitest, Playwright); GitHub Actions CI with secret scanning, type-checking and integration tests against real MySQL; Docker, Nginx and PM2 deployments with pre-deploy backups and automatic rollback.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="job-head">
+    <div><span class="job-title">UX/UI Designer &amp; Developer (Graduation Thesis)</span> · <span class="job-org">Norkut, C.A.</span></div>
+    <div class="dates">Jan 2025 – Present</div>
+  </div>
+  <ul>
+    <li>Built Figma component libraries using Atomic Design tokens.</li>
+    <li>Produced wireframes and clickable prototypes to define scope and validate user flows before development.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="job-head">
+    <div><span class="job-title">Quality Assurance Intern</span> · <span class="job-org">Norkut, C.A.</span></div>
+    <div class="dates">Jan 2023 – Dec 2023</div>
+  </div>
+  <ul>
+    <li>Wrote and ran Selenium WebDriver browser automation to cut manual regression effort.</li>
+    <li>Ran module test cycles, documented defects and worked with development squads on fixes.</li>
+  </ul>
+</div>
+
+<h2>Education</h2>
+<div class="job">
+  <div class="job-head">
+    <div><span class="job-title">B.Sc. in Computer Science</span> · <span class="job-org">Universidad de Oriente (UDO), Venezuela</span></div>
+    <div class="dates">2018 – Present</div>
+  </div>
+  <p>10th semester; internship completed, defense in January 2027. Academic project: “Haircare By Lui” booking system (Django, MySQL, XP).</p>
+</div>
+
+<h2>Skills</h2>
+<dl class="skills">
+  <dt>Backend</dt><dd>Node.js, Express, TypeScript, Prisma ORM, Python, Django, REST APIs, webhooks, JWT</dd>
+  <dt>Frontend</dt><dd>React 19, Next.js 15, Vite, Tailwind CSS, HTML/CSS, design systems</dd>
+  <dt>Mobile</dt><dd>Flutter, Dart, Riverpod, go_router, Firebase (Firestore, Cloud Messaging)</dd>
+  <dt>Databases</dt><dd>MySQL, PostgreSQL, relational modeling, indexing and query optimization</dd>
+  <dt>QA &amp; testing</dt><dd>Vitest, Playwright, Selenium WebDriver, Postman, integration and regression testing, Jira</dd>
+  <dt>DevOps</dt><dd>Docker, Docker Compose, Nginx, PM2, GitHub Actions, Git</dd>
+  <dt>Automation &amp; AI</dt><dd>n8n, OpenAI tool-using agents, model evaluation</dd>
+  <dt>Design &amp; methods</dt><dd>Figma, Atomic Design, prototypes · Scrum, XP</dd>
+  <dt>Languages</dt><dd>Spanish (native) · English (advanced written, upper-intermediate spoken)</dd>
+</dl>
+</body>
+</html>

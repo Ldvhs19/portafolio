@@ -1,0 +1,86 @@
+﻿<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CV Luisana Hernández</title>
+<link rel="stylesheet" href="cv.css">
+</head>
+<body>
+<header>
+  <h1>Luisana Hernández Salazar</h1>
+  <div class="role">Desarrolladora Full-Stack &amp; QA</div>
+  <div class="contact">
+    <span>Punta de Piedras, Nueva Esparta, Venezuela</span>
+    <span>+58 412-389-7166</span>
+    <a href="mailto:luisanaudone@gmail.com">luisanaudone@gmail.com</a>
+    <a href="https://github.com/TU-USUARIO">github.com/TU-USUARIO</a>
+    <a href="https://TU-USUARIO.github.io/portafolio">Portafolio: TU-USUARIO.github.io/portafolio</a>
+  </div>
+</header>
+
+<h2>Perfil</h2>
+<p>Estudiante de 10.º semestre de Licenciatura en Informática (UDO) con pasantías culminadas en Grupo BT Travel, donde diseñé, construí y llevé a producción cinco sistemas: una pasarela de pagos integrada con Banco Mercantil, una plataforma de inteligencia comercial con asistente de IA, un verificador de pagos multi-agencia y dos aplicaciones Flutter. Combino desarrollo full-stack (Node.js/TypeScript, React/Next.js, Flutter, MySQL) con prácticas de QA: pruebas automatizadas, CI/CD y validación de APIs y webhooks.</p>
+
+<h2>Experiencia</h2>
+<div class="job">
+  <div class="job-head">
+    <div><span class="job-title">Pasante — Desarrolladora Full-Stack y Automatización</span> · <span class="job-org">Grupo BT Travel</span></div>
+    <div class="dates">Feb 2026 – Dic 2026</div>
+  </div>
+  <ul>
+    <li><b>Pasarela de pagos en producción</b> para el Botón de Pagos Web y C2P de Banco Mercantil (Node.js/TypeScript, Express, Prisma, MySQL, Next.js 15): multi-comercio, cifrado AES-128 según la especificación del banco, webhooks con ACK, deduplicación e idempotencia para evitar cobros dobles.</li>
+    <li><b>Plataforma de Inteligencia Comercial y CRM</b> desarrollada en ~3 meses (296 commits): React 19 + Express/Prisma, 47 modelos de datos, ~180 endpoints REST y control de acceso de 5 roles con reglas de privacidad financiera.</li>
+    <li><b>Asistente de IA</b> con n8n + OpenAI y 22 herramientas sobre una API de solo lectura que respeta los permisos del usuario; armé un banco de evaluación verificado con SQL y comparé modelos (13/13 aciertos, mediana ~6 s).</li>
+    <li><b>Optimización de rendimiento:</b> índices de cobertura, SQL de una sola pasada y caché por alcance (una consulta bajó de 41 s a &lt;300 ms); importación masiva desde el ERP por lotes con progreso en tiempo real.</li>
+    <li><b>Verificador de pagos multi-agencia</b> (Express, MySQL, React): verificación en tiempo real contra la API de Mercantil, detección de comprobantes duplicados y bot de WhatsApp con n8n + IA que valida comprobantes.</li>
+    <li><b>Apps Flutter:</b> encuestas de satisfacción multi-empresa con formularios dinámicos y dashboard (Riverpod, Firestore), y app omnicanal WhatsApp/Instagram para agentes con notificaciones push (FCM).</li>
+    <li><b>Calidad y DevOps:</b> ~150 casos de prueba (Vitest, Playwright), CI en GitHub Actions con escaneo de secretos, type-check e integración contra MySQL real; despliegues con Docker, Nginx y PM2 con backup previo y rollback automático.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="job-head">
+    <div><span class="job-title">Diseñadora y Desarrolladora UX/UI (Trabajo de Grado)</span> · <span class="job-org">Norkut, C.A.</span></div>
+    <div class="dates">Ene 2025 – Presente</div>
+  </div>
+  <ul>
+    <li>Construí bibliotecas de componentes en Figma con tokens de Atomic Design.</li>
+    <li>Diseñé wireframes y prototipos navegables para definir el alcance y validar flujos de usuario antes del desarrollo.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="job-head">
+    <div><span class="job-title">Pasante de Aseguramiento de Calidad (QA)</span> · <span class="job-org">Norkut, C.A.</span></div>
+    <div class="dates">Ene 2023 – Dic 2023</div>
+  </div>
+  <ul>
+    <li>Escribí y ejecuté scripts de automatización con Selenium WebDriver para reducir las pruebas de regresión manuales.</li>
+    <li>Ejecuté ciclos de pruebas por módulo, documenté defectos y coordiné correcciones con los equipos de desarrollo.</li>
+  </ul>
+</div>
+
+<h2>Formación</h2>
+<div class="job">
+  <div class="job-head">
+    <div><span class="job-title">Licenciatura en Informática</span> · <span class="job-org">Universidad de Oriente (UDO), Núcleo Nueva Esparta</span></div>
+    <div class="dates">2018 – Presente</div>
+  </div>
+  <p>10.º semestre. Pasantías culminadas; exposición en enero de 2027. Proyecto académico: sistema web de reservas “Haircare By Lui” (Django, MySQL, metodología XP).</p>
+</div>
+
+<h2>Habilidades</h2>
+<dl class="skills">
+  <dt>Backend</dt><dd>Node.js, Express, TypeScript, Prisma ORM, Python, Django, APIs REST, webhooks, JWT</dd>
+  <dt>Frontend</dt><dd>React 19, Next.js 15, Vite, Tailwind CSS, HTML/CSS, design systems</dd>
+  <dt>Móvil</dt><dd>Flutter, Dart, Riverpod, go_router, Firebase (Firestore, Cloud Messaging)</dd>
+  <dt>Bases de datos</dt><dd>MySQL, PostgreSQL, modelado relacional, índices y optimización de consultas</dd>
+  <dt>QA y testing</dt><dd>Vitest, Playwright, Selenium WebDriver, Postman, pruebas de integración y regresión, Jira</dd>
+  <dt>DevOps</dt><dd>Docker, Docker Compose, Nginx, PM2, GitHub Actions, Git</dd>
+  <dt>Automatización e IA</dt><dd>n8n, agentes OpenAI con herramientas, evaluación de modelos</dd>
+  <dt>Diseño y métodos</dt><dd>Figma, Atomic Design, prototipos · Scrum, XP</dd>
+  <dt>Idiomas</dt><dd>Español (nativo) · Inglés (escrito avanzado, oral intermedio-avanzado)</dd>
+</dl>
+</body>
+</html>
