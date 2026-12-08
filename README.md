@@ -1,4 +1,4 @@
-# Luisana Hernández · Desarrolladora Full-Stack & QA
+﻿# Luisana Hernández · Desarrolladora Full-Stack & QA
 
 Portafolio de los sistemas que diseñé, construí y llevé a producción durante mis pasantías en **Grupo BT Travel** (feb – dic 2026). Soy estudiante de Licenciatura en Informática en la Universidad de Oriente (UDO).
 
@@ -16,7 +16,7 @@ Portafolio de los sistemas que diseñé, construí y llevé a producción durant
 | [Inteligencia Comercial con IA](proyectos/02-inteligencia-comercial-ia.md) | CRM + analítica de ventas + asistente de IA con 22 herramientas | React 19 · Express · Prisma · MySQL · n8n · OpenAI | ✅ Producción |
 | [Verificador de pagos multi-agencia](proyectos/03-verificador-pagos.md) | Verifica pagos contra el banco y bloquea comprobantes duplicados; bot de WhatsApp | Express · MySQL · React · n8n | ✅ Producción |
 | [Encuestas de satisfacción](proyectos/04-encuestas-satisfaccion.md) | Encuestas dinámicas multi-empresa con dashboard | Flutter · Riverpod · Firestore | ✅ Producción |
-| [Órbita Mobile](proyectos/05-orbita-mobile.md) | Bandeja WhatsApp/Instagram para agentes con push | Flutter · FCM | ✅ Producción |
+| [Órbita Mobile](proyectos/05-orbita-mobile.md) | App móvil (WhatsApp/Instagram) para agentes con push; auditoría de la plataforma web e integración de tenants con el CRM | Flutter · FCM | ✅ Producción |
 
 ## En números
 - **5 sistemas** en producción, todos con desarrollo individual

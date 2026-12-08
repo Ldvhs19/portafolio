@@ -21,13 +21,18 @@ Los agentes de ventas y atención respondían clientes de WhatsApp e Instagram d
 ## Arquitectura
 ```mermaid
 flowchart LR
-  WA[WhatsApp / Instagram] --> P[Plataforma Órbita · backend]
+  WA[WhatsApp / Instagram] --> P[Plataforma Órbita · backend de otro equipo]
   P -->|REST + Bearer token| APP[App Flutter]
   P -->|FCM push| APP
   APP -->|registro del dispositivo| P
 ```
 - **Cliente REST**: 9 operaciones (conversaciones, mensajes, respuesta, archivos, estados, contacto, contraseña y registro del dispositivo).
 - **Migración** del cliente a nuevos endpoints móviles, con normalización del modelo de datos del chat.
+
+## Mi rol en la plataforma web Órbita
+El backend y el frontend web de Órbita los desarrolló otro equipo. Mi participación fue:
+- **Auditoría funcional y de UX** de la plataforma, con propuestas de mejora.
+- **Integración de los tenants de Órbita** que se administran desde el CRM [Commercial AI](02-inteligencia-comercial-ia.md).
 
 ## Stack
 Flutter · Dart · Firebase Cloud Messaging · flutter_local_notifications · REST
