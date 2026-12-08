@@ -31,4 +31,4 @@ Portafolio de los sistemas que diseñé, construí y llevé a producción durant
 ---
 
 ### Nota sobre el código
-El código fuente de estos sistemas es propiedad de Grupo BT Travel y está en sus repositorios privados. Este repositorio muestra la arquitectura, las decisiones técnicas y los resultados **sin incluir código, credenciales ni datos de la empresa o de sus clientes**. El código está disponible para revisión ante el jurado o en entrevistas, con autorización de la empresa.
+Estos sistemas están en producción y su código fuente se mantiene en repositorios privados. Este repositorio muestra la arquitectura, las decisiones técnicas y los resultados **sin incluir código fuente, credenciales ni datos de clientes**.
