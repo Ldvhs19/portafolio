@@ -1,6 +1,6 @@
 # Órbita Mobile: bandeja omnicanal para agentes
 
-> App Flutter · Grupo BT Travel · Mar – Jun 2026 · desarrollo individual (cliente móvil)
+> App Flutter · Mar – Jun 2026 · desarrollo individual (cliente móvil)
 
 ## El problema
 Los agentes de ventas y atención respondían clientes de WhatsApp e Instagram de varias unidades de negocio (hoteles, ventas, rent-a-car) y necesitaban atenderlos **desde el teléfono** sin perder mensajes.

@@ -1,6 +1,6 @@
 # Pasarela de pagos con Banco Mercantil (InstantPay)
 
-> Sistema en producción · Grupo BT Travel · May – Nov 2026 · 111 commits · desarrollo individual
+> Sistema en producción · May – Nov 2026 · 111 commits · desarrollo individual
 
 ## El problema
 La agencia necesitaba cobrar en línea con el **Botón de Pagos Web** y **C2P (Pago Móvil)** de Banco Mercantil sin depender de un intermediario. Para eso hacía falta cifrar los datos como exige el banco, recibir sus notificaciones cifradas y garantizar que un pago **nunca se cobre ni se registre dos veces**.

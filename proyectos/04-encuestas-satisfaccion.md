@@ -1,6 +1,6 @@
 # Encuestas de satisfacción multi-empresa (Encuestas BT)
 
-> App Flutter (Android + web) · Grupo BT Travel · 2026 · desarrollo individual
+> App Flutter (Android + web) · 2026 · desarrollo individual
 
 ## El problema
 Las encuestas de satisfacción de hoteles y excursiones se hacían en papel, sin reportes consolidados por empresa. Además, cada vez que cambiaban las preguntas había que modificar la app.

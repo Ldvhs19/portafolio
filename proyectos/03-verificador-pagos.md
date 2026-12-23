@@ -1,6 +1,6 @@
 # Verificador de pagos multi-agencia (BTPagos)
 
-> Sistema en producción · Grupo BT Travel · Abr – Sep 2026 · desarrollo individual
+> Sistema en producción · Abr – Sep 2026 · desarrollo individual
 
 ## El problema
 Los clientes reportan pagos (Pago Móvil, transferencias, Zelle, Binance) enviando capturas. El personal de cobranza tenía que revisarlos a mano y el mismo comprobante podía usarse **dos veces** en agencias distintas.
